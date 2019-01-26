@@ -8,4 +8,3 @@ Here are the mappings for all the actuators and manipulators.
 | Back Plate Limit Switch (Man.) |               |
 | Folded Back Limit Switch (Man.) |              |
 | Intake Position Limit Switch (Man.) |           |
-| 
