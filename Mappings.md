@@ -5,4 +5,6 @@ Here are the mappings for all the actuators and manipulators.
 | Red LED        |               |
 | Green LED      |               |
 | Blue LED       |               |
-|                |               |
+| Back Plate Limit Switch |               |
+| Folded Back Limit Switch |              |
+| Intake Position Limit Switch |           |
