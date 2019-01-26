@@ -1,0 +1,1 @@
+Here are the mappings for all the actuators and manipulators.
