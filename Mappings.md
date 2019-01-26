@@ -9,8 +9,8 @@ Here are the mappings for all the actuators and manipulators.
 |      5      | Folded Back Limit Switch (Man.) | 
 |       6        | Intake Position Limit Switch (Man.) |
 
-|Number| Analog Inputs|
-|--------|---------|
-|1| |
-|2| |
-|3| |
+|Number| Analog Inputs|      |Number| LED Color|
+|--------|---------|          |------|---------|
+|1| |                           |1| Red|
+|2| |                            |2| Green|
+|3| |                            |3| Blue|
