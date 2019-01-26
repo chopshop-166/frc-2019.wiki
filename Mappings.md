@@ -2,9 +2,9 @@ Here are the mappings for all the actuators and manipulators.
 
 |Number| Digital Inputs | 
 |-----------| -------------- |
-|             | Red LED        |  
-|            | Green LED      | 
-|             | Blue LED       |
-|           | Back Plate Limit Switch (Man.) |
-|            | Folded Back Limit Switch (Man.) | 
-|               | Intake Position Limit Switch (Man.) |
+|    1         |        |  
+|     2       |      | 
+|     3        |        |
+|      4     | Back Plate Limit Switch (Man.) |
+|      5      | Folded Back Limit Switch (Man.) | 
+|       6        | Intake Position Limit Switch (Man.) |
