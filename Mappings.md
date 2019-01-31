@@ -2,15 +2,56 @@ Here are the mappings for all the actuators and manipulators.
 
 |Number| Digital Inputs/Outputs | State |
 |------| ---------------------- | ----- |
-| 1 | LED Red | Output |
-| 2 | LED Green | Output |
-| 3 | LED Blue | Output |
-| 4 | Back Plate Limit Switch (Man.) | Input |
-| 5 | Folded Back Limit Switch (Man.) | Input |
-| 6 | Intake Position Limit Switch (Man.) | Input |
+| 0 | LED Red | Output |
+| 1 | LED Green | Output |
+| 2 | LED Blue | Output |
+| 3 | Back Plate Limit Switch (Man.) | Input |
+| 4 | Folded Back Limit Switch (Man.) | Input |
+| 5 | Intake Position Limit Switch (Man.) | Input |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
 
-|Number| Analog Inputs|     
-|--------|---------|         
-|1| |
-|2| |
-|3| |
+|Number| PWM |
+|------| --- |
+| 0 | |
+| 1 | |
+| 2 | |
+| 3 | |
+| 4 | |
+| 5 | |
+| 6 | |
+| 7 | |
+| 8 | |
+| 9 | |
+
+| Number | CAN |
+| ------ | --- |
+| 2 | |
+| 3 | |
+| 4 | |
+| 5 | |
+| 6 | |
+| 7 | |
+| 8 | |
+| 9 | |
+| 10 | |
+| 11 | |
+| 12 | |
+| 13 | |
+| 14 | |
+| 15 | |
+
+| Number | Relay |
+| ------ | ----- |
+| 0 | |
+| 1 | |
+| 2 | |
+| 3 | |
+
+| Number | Analog Inputs|     
+| ------ | ------------ |         
+| 0 | |
+| 1 | |
+| 2 | |
