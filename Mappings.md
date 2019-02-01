@@ -28,6 +28,8 @@ Here are the mappings for all the actuators and manipulators.
 
 | Number | CAN |
 | ------ | --- |
+| 0 | Reserved |
+| 1 | Reserved |
 | 2 | |
 | 3 | |
 | 4 | |
